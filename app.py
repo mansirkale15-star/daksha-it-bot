@@ -48,7 +48,7 @@ Other details:
 
 st.set_page_config(page_title="DAKSHA IT Help Desk", page_icon="💻")
 st.title("DAKSHA IT Help Desk")
-st.caption("Skill Today, Success Tomorrow | Ask in English or मराठी")
+st.caption("ज्ञानं वै श्रेष्ठतमम् कर्मः | Ask in English or मराठी")
 
 
 @st.cache_resource
